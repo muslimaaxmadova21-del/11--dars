@@ -1,0 +1,25 @@
+.title{
+    background-color: bisque;
+    text-align: center;
+    color: blue;
+}
+img{
+    height: 300px;
+    width: 450px;
+}
+.red{
+    color: red;
+}
+
+.title2{
+    background-color: darkgreen;
+    color: greenyellow;
+}
+.title3{
+    background-color: aquamarine;
+    color: brown;
+}
+.red2{
+    color: brown;
+    text-align: end;
+}
